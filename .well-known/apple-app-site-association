@@ -1,0 +1,20 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "RSYABLLBAJ.com.mikelindberg.wordhearth"
+        ],
+        "components": [
+          {
+            "/": "/wordhearth/p/*",
+            "?": {
+              "d": "?*"
+            },
+            "comment": "Shared puzzles only. Replace TEAMID with the 10-character Apple Team ID before publishing. No Team ID is stored in this repo."
+          }
+        ]
+      }
+    ]
+  }
+}
